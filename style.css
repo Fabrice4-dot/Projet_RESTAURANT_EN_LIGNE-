@@ -1,0 +1,218 @@
+*{
+    margin: 2px;
+    padding: 2px;
+}
+
+
+
+:root{
+    --fond:rgb(251, 243, 243);
+    --texte: black;
+    --accent:rgb(237, 115, 49);
+}
+
+body{
+    background-color: var(--fond);
+    color: var(--texte);
+    font-family: 'Jost', sans-serif;
+    line-height: 1.6;width: 100%;
+
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: beige;
+    border: 1px solid;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 2px;
+    border-bottom: 2px solid black;
+}
+
+header p{
+    font-family: 'playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.navbar{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.navbar a{
+    color: var(--texte);
+    text-decoration: none;
+    font-weight: 400;
+    transition: 0.5s;
+}
+
+.navbar a:hover{
+    color: var(--accent);
+}
+
+.navbar .btn {
+    background-color: blue;
+    color: rgb(244, 245, 248);
+    padding: 0.3rem 0.5rem;
+    border-radius: 15px;
+    font-weight: 500;
+}
+
+#accueil{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.45),rgba(0, 0, 0, 0.45)), url(images/hero.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    width: 100%;
+    height: 400px;
+}
+
+#accueil h1{
+    font-size: 3rem;
+    margin-bottom: 7rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    color: antiquewhite;
+}
+#accueil p{
+    color:blanchedalmond;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    padding-top:1px;
+
+}
+
+#accueil button{
+    background-color: rgb(16, 141, 243);
+    color: beige;
+    border: none;
+    padding: 0.8rem  2rem;
+    margin: 0 0.5px;
+    cursor: pointer;
+    font-family: 'Jost', sans-serif;
+    transition: background 0.5s;
+    border-radius: 20px;
+    font-display: 400;
+}
+
+#accueil button:hover{
+    background-color: var(--accent);
+}
+
+section{
+    padding: 4px 3px;
+    max-width: 1100px;
+    margin: 2px;
+    height: 400px;
+}
+
+section h2{
+    font-size: 24px;
+    margin-bottom: 18px;
+    color: black;
+
+}
+
+#a-propos{
+    display: flex;
+    height: 400px;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+#a-propos .texte{
+    flex: 1;
+}
+
+#a-propos .texte p{
+    font-size: 20Spx;
+}
+#a-propos .texte article{
+    background-color: antiquewhite;
+    padding: 5px;
+    border-left: 3px solid burlywood;
+    margin: 18px;
+}
+
+#a-propos .texte ul{
+    list-style: none;
+    padding: 0;
+}
+
+#a-propos .texte li{
+    padding: 6px 0;
+    color: green;
+    font-weight: 500;
+}
+ #a-propos .texte li::before{
+    content: "-";
+    color: rgb(34, 32, 31);
+ }
+
+#a-propos figure{
+    flex: 1;
+}
+
+#a-propos figure img{
+    width: 500px;
+    height: 300px;
+    
+}
+
+#commande{
+    margin: 5rem;
+    width: 100%;
+}
+
+#commande h2,p{
+    font-size: 1500;
+    text-align: center;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+thead{
+    background-color: rgb(226, 235, 243);
+    color: black;
+}
+
+th,td{
+    padding: 1rem;
+    text-align: left;
+    border: 1px solid black;
+    
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 500px;
+}
+
+label{
+    font-weight: 500;
+    color: black;
+}
+
+input, select, textarea{
+    padding: 0.4rem;
+    border: 1px solid black;
+    background-color: rgb(255, 253, 249);
+    font-family: 'Jost',sans-serif;
+    font-size: 12px;
+}

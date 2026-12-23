@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en/fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant chez Force-N</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gdtatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Pkayfair+Display:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <p>Force-N Food</p>
+        <nav class="navbar">
+            <a href="#accueil">Accueil</a>
+            <a href="#a-propos">A propos</a>
+            <a href="#contact">Contact</a>
+            <a href="#commande" class="btn">Commander</a>
+        </nav>
+    </header>
+    <main>
+        <div id="accueil">
+            <div class="home-text">
+                <h1>Bienvenue au Restaurant chez Force-N Food</h1>
+                <p>Nous sommes un restaurant en ligne qui livre partout en Afrique</p>
+                <button>COMMANDER</button>
+                <button>Voir le Menu</button>
+            </div>
+           
+           
+        </div>
+
+        <section id="a-propos">
+            <div class="texte">
+                 <h2>A propos de Force-N Food</h2>
+                <p>Bienvenue chez Chez Force-N Food, votre destination culinaire en ligne de confiance. Nous sommes fiers de vous offrir une expérience gastronomique exceptionnelle, livrée directement à votre porte.</p>
+                <article>
+                    <ul>
+                        <li>Livraison rapide</li>
+                        <li>Cuisine locale</li>
+                        <li>Prix accessible</li>
+                    </ul>
+                </article>
+            </div>
+           
+            <figure>
+                <img src="C:\Users\Utilisateur\OneDrive\Desktop\Projet_mentorat\images\vue.jpeg" alt="">
+            </figure>
+        </section>
+
+        <section id="commande">
+            <h2>Notre Menu</h2>
+            <p>Voici nos menu selon certains pays de la région</p>
+            <table>
+                <thead>
+                    <tr><th>Pays</th><th>Plat</th><th>Prix</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Bénin</td><td>Igname pillé</td><td>1500Fcfa</td></tr>
+                    <tr><td>Sénégal</td><td>Couscous</td><td>2500Fcfa</td></tr>
+                    <tr><td>Nigéria</td><td>Eba</td><td>5000 Naira</td></tr>
+                    <tr><td>Côte d'ivoir</td><td>Atiéké</td><td>15000Fcfa</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="content">
+            <h2>Nous contacter</h2>
+            <form action="">
+                <label for="nom">Votre nom complet</label><br>
+                <input type="text"><br>
+                <label for="Email">Votre addrese mail</label><br>
+                <input type="email"><br>
+                <label for="plat">Plat choisi</label><br>
+                <select name="plat" id="plats">Plats</select><br>
+                <label for="description">Description</label><br>
+                <textarea name="description" id="descript"></textarea><br>
+                <label for="télephone">Tél</label>
+                <address>
+                    <input type="number">
+                </address>
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+    
+</body>
+</html>
