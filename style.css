@@ -74,7 +74,7 @@ header p{
 }
 
 #accueil{
-    background-image:linear-gradient(rgba(0, 0, 0, 0.45),rgba(0, 0, 0, 0.45)), url("images/hero.jpeg");
+    background-image:linear-gradient(rgba(0, 0, 0, 0.45),rgba(0, 0, 0, 0.45)), url("hero.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -136,7 +136,7 @@ section h2{
 }
 
 #a-propos{
-    background-image:linear-gradient(rgba(251, 248, 248, 0.916),rgba(239, 233, 233, 0.801)), url(images/hero.jpeg) ;
+    background-image:linear-gradient(rgba(251, 248, 248, 0.916),rgba(239, 233, 233, 0.801)), url("hero.jpeg") ;
     margin: 0;
     display: block;
     height: 100dvh;
